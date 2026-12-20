@@ -1,0 +1,15 @@
+# Dependencies and logs
+node_modules/
+*.log
+
+# Local environment
+.env
+.env.*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
