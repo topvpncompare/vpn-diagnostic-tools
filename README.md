@@ -43,7 +43,7 @@ javascript:(function(){var u='https://topvpncompare.com/tools/where-to-watch-fin
 
 1. Highlight a movie or show title on any page. If you highlight nothing, the bookmarklet uses the page title and removes endings such as ` - IMDb` and ` | Netflix`.
 2. Click **Check Streaming Country**.
-3. The region finder opens in a new tab, with the title in its address as `?q=`. If the search box is empty, type the title there and pick it from the list.
+3. The region finder opens in a new tab and searches for that title. Pick the right match from the list to see where it is streaming.
 
 Some sites block bookmarklets with a strict security policy. If nothing happens, open the [region finder](https://topvpncompare.com/tools/where-to-watch-finder/) directly.
 
